@@ -1,0 +1,4 @@
+warning: memory usage high
+error: database unavailable
+info: backup completed
+debug: cache cleared

@@ -1,0 +1,5 @@
+error: file not found
+warning: disk space low
+info: system started
+error: permission denied
+success: operation completed
